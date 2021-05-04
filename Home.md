@@ -1,6 +1,6 @@
 Welcome to the sec440-wordpress wiki!
 
-Joe: `1qaz@WSX3edc`
+Joe: `1qaz@WSX3edc`  
 Deployer: `unsecurepassword`
 
 These should not be used in any environment!
